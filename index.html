@@ -717,6 +717,10 @@
     return false;
   }
 
+  function arDigits(value) {
+    return String(value).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[d]; });
+  }
+
   function escapeHtml(text) {
     return text.replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
@@ -764,9 +768,9 @@
         } else if (shown === 2) {
           status.innerHTML = 'لقينا نتيجتين مطابقتين لـ ' + quoted + '.';
         } else if (shown <= 10) {
-          status.innerHTML = 'لقينا <b>' + shown + '</b> نتائج مطابقة لـ ' + quoted + '.';
+          status.innerHTML = 'لقينا <b>' + arDigits(shown) + '</b> نتائج مطابقة لـ ' + quoted + '.';
         } else {
-          status.innerHTML = 'لقينا <b>' + shown + '</b> نتيجة مطابقة لـ ' + quoted + '.';
+          status.innerHTML = 'لقينا <b>' + arDigits(shown) + '</b> نتيجة مطابقة لـ ' + quoted + '.';
         }
       }
       if (empty) empty.hidden = !(words.length && shown === 0);
