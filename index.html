@@ -91,6 +91,17 @@
     <div class="wrap">
       <h2>إيه اللي بنعمله</h2>
       <p class="section-sub">سبع خدمات بتتغطى من نفس الفريق، وكل واحدة ليها صفحتها بالتفاصيل والأسعار.</p>
+      <div class="search-bar" data-search data-search-root="#services" data-search-items=".card">
+        <label class="search-label" for="services-search">دوّر على خدمة</label>
+        <div class="search-field">
+          <span class="search-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.2-3.2"></path></svg></span>
+          <input class="search-input" id="services-search" type="search" placeholder="اكتب اسم الخدمة: فيديو، ثمبنيلز، إعلانات…" autocomplete="off" spellcheck="false">
+        </div>
+        <p class="search-status" data-search-status aria-live="polite"></p>
+        <div class="search-empty" data-search-empty hidden>
+          <p>مفيش حاجة بالاسم ده. جرّب كلمة تانية، أو <a href="https://wa.me/201555695569" target="_blank" rel="noopener">اسألني على واتساب</a>.</p>
+        </div>
+      </div>
 
       <div class="grid grid-3">
         <article class="card">
@@ -171,6 +182,7 @@
         </article>
       </div>
 
+      <div class="search-group" data-search-group>
       <h3 style="font-size:20px;margin:40px 0 8px;font-weight:800">خدمات إضافية</h3>
       <p class="section-sub" style="margin-bottom:24px">بتتاخد لوحدها أو تتضاف على الباقة.</p>
 
@@ -240,6 +252,7 @@
             <a href="https://wa.me/201555695569" target="_blank" rel="noopener">اطلب متجر</a>
           </p>
         </article>
+      </div>
       </div>
     </div>
   </section>
@@ -435,6 +448,54 @@
       <h2>الباقات</h2>
       <p class="section-sub">باقات إدارة كاملة بالجنيه شهريًا. أي خدمة زيادة بتتضاف بسعرها المعلن، أو بنعمل باقة على مقاس الشغل.</p>
 
+      <div class="calc" data-calc>
+        <div class="calc-head">
+          <h3>احسب سعرك التقديري</h3>
+          <p>اختار نوع الخدمة وعدد القطع في الشهر، والسعر بيظهر على طول.</p>
+        </div>
+
+        <div class="calc-grid">
+          <div class="calc-field">
+            <label class="calc-label" for="calc-type">نوع الخدمة</label>
+            <select class="calc-select" id="calc-type" data-calc-type>
+              <option value="social">إدارة سوشيال ميديا</option>
+              <option value="posts">كتابة بوستات وكابشنات</option>
+              <option value="scripts">كتابة سكريبتات فيديو</option>
+              <option value="articles">كتابة مقالات</option>
+            </select>
+          </div>
+
+          <div class="calc-field">
+            <label class="calc-label" for="calc-qty"><span data-calc-unit>عدد البوستات في الشهر</span>: <b data-calc-qty>١٢</b></label>
+            <input class="calc-range" id="calc-qty" type="range" min="4" max="40" step="1" value="12" data-calc-range>
+            <div class="calc-scale"><span data-calc-min>٤</span><span data-calc-max>٤٠</span></div>
+          </div>
+        </div>
+
+        <div class="calc-out">
+          <div>
+            <p class="calc-out-label">السعر التقديري</p>
+            <p class="calc-price"><b data-calc-price aria-live="polite">٧٥٠٠</b> <span>جنيه / شهر</span></p>
+            <p class="calc-package" data-calc-package>ده سعر باقة بداية (١٢ بوست) بالظبط.</p>
+          </div>
+          <a class="btn btn-big calc-btn" data-calc-wa href="https://wa.me/201555695569" target="_blank" rel="noopener">ابعت على واتساب</a>
+        </div>
+
+        <p class="calc-note">الأرقام تقديرية ومبنية على باقات الموقع، والسعر النهائي بيتحدد بعد ما نعرف المحتوى وعدد المنصات. الإعلانات المدفوعة مش داخلة في الحساب.</p>
+      </div>
+
+      <div class="search-bar" data-search data-search-root="#pricing" data-search-items=".price-card, .sample">
+        <label class="search-label" for="pricing-search">دوّر على باقة أو سعر</label>
+        <div class="search-field">
+          <span class="search-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.2-3.2"></path></svg></span>
+          <input class="search-input" id="pricing-search" type="search" placeholder="اكتب اسم الباقة أو الخدمة: نمو، فيديو، ثمبنيلز…" autocomplete="off" spellcheck="false">
+        </div>
+        <p class="search-status" data-search-status aria-live="polite"></p>
+        <div class="search-empty" data-search-empty hidden>
+          <p>مفيش حاجة بالاسم ده. جرّب كلمة تانية، أو <a href="https://wa.me/201555695569" target="_blank" rel="noopener">اسألني على واتساب</a>.</p>
+        </div>
+      </div>
+
       <div class="price-grid">
         <article class="price-card">
           <h3>باقة بداية</h3>
@@ -477,6 +538,7 @@
         </article>
       </div>
 
+      <div class="search-group" data-search-group>
       <h3 style="font-size:19px;margin:34px 0 12px;font-weight:800">خدمات بتتضاف للباقة</h3>
       <ul class="samples">
         <li class="sample">
@@ -537,6 +599,8 @@
         </li>
       </ul>
 
+      </div>
+
       <p class="price-note">الأسعار مش شاملة أي إعلانات مدفوعة. تحب نبدأ بباقة على مقاس شغلك؟ <a href="https://wa.me/201555695569" target="_blank" rel="noopener">كلّمنا على واتساب</a>.</p>
     </div>
   </section>
@@ -572,8 +636,36 @@
   <section id="contact" class="section contact">
     <div class="wrap contact-inner">
       <h2>عندك براند وعايز فريق يمسكه كله؟</h2>
-      <p class="lead">ابعت رسالة على واتساب بقصة البراند، وهنرد عليك بخطة وسعر واضح.</p>
-      <a class="btn btn-big" href="https://wa.me/201555695569" target="_blank" rel="noopener">واتساب: <bdi dir="ltr">0155 569 5569</bdi></a>
+      <p class="lead">اكتب رسالتك تحت واضغط إرسال، وهتفتح جاهزة على واتساب. لو مش بتحب واتساب، ابعت إيميل بنفس الكلام.</p>
+
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="field">
+          <label for="cf-name">الاسم</label>
+          <input id="cf-name" name="name" type="text" autocomplete="name" placeholder="اسمك" required>
+          <p class="field-error">اكتب اسمك الأول.</p>
+        </div>
+        <div class="field">
+          <label for="cf-contact">رقم الموبايل أو الإيميل</label>
+          <input id="cf-contact" name="contact" type="text" autocomplete="tel" placeholder="01xxxxxxxxx أو name@example.com" required>
+          <p class="field-error">اكتب رقم موبايل أو إيميل أقدر أرد عليه.</p>
+        </div>
+        <div class="field">
+          <label for="cf-message">الرسالة</label>
+          <textarea id="cf-message" name="message" rows="4" placeholder="اكتب عن البراند، والخدمة اللي محتاجها، والميزانية لو في بالك رقم." required></textarea>
+          <p class="field-error">اكتب رسالتك الأول.</p>
+        </div>
+        <div class="form-actions">
+          <button class="btn btn-big" type="submit">ابعت على واتساب</button>
+          <a class="btn btn-ghost" id="cf-email" href="mailto:doomxai@gmail.com">أو ابعت إيميل</a>
+        </div>
+        <p class="form-status" id="cf-status" aria-live="polite"></p>
+        <p class="form-note">مفيش سيرفر ومفيش تخزين: الزرار بيفتح واتساب على <bdi dir="ltr">0155 569 5569</bdi> بالرسالة جاهزة، وإنت اللي بتدوس إرسال جوه واتساب.</p>
+      </form>
+
+      <div class="contact-direct">
+        <p class="muted">أو كلّمنا على واتساب على طول:</p>
+        <a class="btn" href="https://wa.me/201555695569" target="_blank" rel="noopener">واتساب: <bdi dir="ltr">0155 569 5569</bdi></a>
+      </div>
     </div>
   </section>
 </main>
@@ -585,5 +677,196 @@
   </div>
 </footer>
 
+<script>
+/* بحث فوري في كروت الخدمات والباقات + فورم التواصل على واتساب — من غير سيرفر */
+(function () {
+  'use strict';
+
+  /* ---------- بحث ---------- */
+  var AR_DIGITS = { '٠': '0', '١': '1', '٢': '2', '٣': '3', '٤': '4', '٥': '5', '٦': '6', '٧': '7', '٨': '8', '٩': '9' };
+
+  function normalize(value) {
+    var s = String(value == null ? '' : value).toLowerCase();
+    s = s.replace(/[\u064B-\u0652\u0670\u0640]/g, '');
+    s = s.replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي');
+    s = s.replace(/[٠-٩]/g, function (d) { return AR_DIGITS[d]; });
+    s = s.replace(/[^0-9a-z\u0600-\u06FF]+/g, ' ');
+    return s.replace(/\s+/g, ' ').trim();
+  }
+
+  function stems(word) {
+    var out = [word];
+    if (word.length > 4 && word.slice(0, 2) === 'ال') out.push(word.slice(2));
+    if (word.length > 3 && /[هي]$/.test(word)) out.push(word.slice(0, -1));
+    return out;
+  }
+
+  function wordMatches(text, word) {
+    var forms = stems(word);
+    for (var f = 0; f < forms.length; f++) {
+      var w = forms[f];
+      if (!w) continue;
+      if (text.indexOf(w) !== -1) return true;
+      if (w.length >= 3) {
+        var words = text.split(' ');
+        for (var i = 0; i < words.length; i++) {
+          if (words[i].length >= 3 && words[i].indexOf(w) === 0) return true;
+        }
+      }
+    }
+    return false;
+  }
+
+  function escapeHtml(text) {
+    return text.replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  function setupSearch(bar) {
+    var input = bar.querySelector('.search-input');
+    var status = bar.querySelector('[data-search-status]');
+    var rootSelector = bar.getAttribute('data-search-root');
+    var itemSelector = bar.getAttribute('data-search-items');
+    var root = rootSelector ? document.querySelector(rootSelector) : null;
+    if (!input || !root) return;
+    var items = Array.prototype.slice.call(root.querySelectorAll(itemSelector || '.card'));
+    if (!items.length) return;
+    var empty = root.querySelector('[data-search-empty]');
+    var groups = Array.prototype.slice.call(root.querySelectorAll('[data-search-group]'));
+    var haystack = items.map(function (el) { return normalize(el.textContent); });
+
+    function apply() {
+      var query = normalize(input.value);
+      var words = query ? query.split(' ').filter(Boolean) : [];
+      var shown = 0;
+      for (var i = 0; i < items.length; i++) {
+        var ok = words.length === 0 || words.every(function (w) { return wordMatches(haystack[i], w); });
+        items[i].hidden = !ok;
+        if (ok) shown++;
+      }
+      for (var g = 0; g < groups.length; g++) {
+        var inner = groups[g].querySelectorAll(itemSelector || '.card');
+        var any = false;
+        for (var k = 0; k < inner.length; k++) {
+          if (!inner[k].hidden) { any = true; break; }
+        }
+        groups[g].hidden = !any;
+      }
+      if (status) {
+        var quoted = '«' + escapeHtml(input.value.trim()) + '»';
+        if (!words.length) {
+          status.textContent = '';
+        } else if (shown === 0) {
+          status.textContent = '';
+        } else if (shown === 1) {
+          status.innerHTML = 'لقينا نتيجة واحدة مطابقة لـ ' + quoted + '.';
+        } else if (shown === 2) {
+          status.innerHTML = 'لقينا نتيجتين مطابقتين لـ ' + quoted + '.';
+        } else if (shown <= 10) {
+          status.innerHTML = 'لقينا <b>' + shown + '</b> نتائج مطابقة لـ ' + quoted + '.';
+        } else {
+          status.innerHTML = 'لقينا <b>' + shown + '</b> نتيجة مطابقة لـ ' + quoted + '.';
+        }
+      }
+      if (empty) empty.hidden = !(words.length && shown === 0);
+    }
+
+    input.addEventListener('input', apply);
+    input.addEventListener('search', apply);
+    input.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' || event.key === 'Esc') {
+        input.value = '';
+        apply();
+      }
+    });
+    apply();
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-search]'), setupSearch);
+
+  /* ---------- فورم التواصل ---------- */
+  var form = document.getElementById('contact-form');
+  if (!form) return;
+
+  var WHATSAPP = '201555695569';
+  var EMAIL = 'doomxai@gmail.com';
+  var nameInput = document.getElementById('cf-name');
+  var contactInput = document.getElementById('cf-contact');
+  var messageInput = document.getElementById('cf-message');
+  var status = document.getElementById('cf-status');
+  var emailLink = document.getElementById('cf-email');
+  var fields = [nameInput, contactInput, messageInput];
+
+  function body() {
+    var name = nameInput.value.trim();
+    var contact = contactInput.value.trim();
+    var message = messageInput.value.trim();
+    var lines = [];
+    if (name) lines.push('الاسم: ' + name);
+    if (contact) lines.push('التواصل: ' + contact);
+    if (message) lines.push('', message);
+    return lines.join('\n').trim();
+  }
+
+  function whatsappUrl() {
+    return 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(body());
+  }
+
+  function emailUrl() {
+    var name = nameInput.value.trim();
+    var subject = 'رسالة من الموقع' + (name ? ' — ' + name : '');
+    return 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body());
+  }
+
+  function setError(input, on) {
+    var field = input.parentNode;
+    if (field && field.classList) field.classList.toggle('has-error', !!on);
+  }
+
+  function clearStatus() {
+    status.textContent = '';
+    status.style.color = '';
+  }
+
+  function syncEmail() {
+    if (emailLink) emailLink.href = emailUrl();
+  }
+
+  fields.forEach(function (input) {
+    input.addEventListener('input', function () {
+      setError(input, false);
+      clearStatus();
+      syncEmail();
+    });
+  });
+
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    var missing = fields.filter(function (input) { return !input.value.trim(); });
+    fields.forEach(function (input) { setError(input, missing.indexOf(input) !== -1); });
+    if (missing.length) {
+      status.textContent = 'كمّل الخانات الناقصة الأول.';
+      status.style.color = '#ff8f8f';
+      missing[0].focus();
+      return;
+    }
+    status.textContent = 'بنفتح واتساب بالرسالة جاهزة…';
+    status.style.color = '';
+    syncEmail();
+    var link = document.createElement('a');
+    link.href = whatsappUrl();
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  });
+
+  syncEmail();
+})();
+</script>
+
+<script src="calculator.js" defer></script>
 </body>
 </html>
