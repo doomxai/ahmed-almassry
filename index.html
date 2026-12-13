@@ -42,14 +42,22 @@
     <div class="logo"><img src="logo-dark.svg" alt="أحمد المصري" width="133" height="46"></div>
     <nav class="nav">
       <a href="#services">الخدمات</a>
-      <a href="#team">الفريق</a>
-      <a href="#work">النماذج</a>
+      <a href="#gallery">أعمالنا</a>
+      <a href="#voice">عينات صوت</a>
       <a href="#pricing">الباقات</a>
-      <a href="social-media.html">السوشيال والمحتوى</a>
-      <a href="services.html">الفيديو</a>
-      <a href="thumbnails.html">الثمبنيلز</a>
-      <a href="media-buying.html">الميديا باينج</a>
-      <a href="production.html">إنتاج</a>
+      <a href="#team">الفريق</a>
+      <details class="nav-more">
+        <summary>صفحات</summary>
+        <div class="nav-more-menu">
+          <a href="#work">النماذج</a>
+          <a href="social-media.html">السوشيال والمحتوى</a>
+          <a href="services.html">الفيديو</a>
+          <a href="thumbnails.html">الثمبنيلز</a>
+          <a href="media-buying.html">الميديا باينج</a>
+          <a href="production.html">إنتاج</a>
+          <a href="support.html">ابعتلي دولار</a>
+        </div>
+      </details>
       <a class="btn btn-small" href="https://wa.me/201555695569" target="_blank" rel="noopener">كلمنا</a>
     </nav>
   </div>
@@ -443,6 +451,79 @@
     </div>
   </section>
 
+  <section id="gallery" class="section">
+    <div class="wrap">
+      <h2>أعمالنا</h2>
+      <p class="section-sub">مشاهد جرافيك من شغلنا اليومي، وبروفايلات البراندات. دوس على أي صورة تشوفها بحجم أكبر.</p>
+
+      <ul class="work-grid">
+        <li><button class="work-item" type="button" data-full="assets/work/scene-01.jpg" data-caption="مشهد جرافيك — حلقة ريلزاوي">
+          <img src="assets/work/scene-01.jpg" alt="مشهد جرافيك من حلقات ريلزاوي" loading="lazy" decoding="async" width="700" height="1244">
+          <span class="work-tag">مشهد من حلقة</span>
+        </button></li>
+        <li><button class="work-item" type="button" data-full="assets/work/scene-02.jpg" data-caption="مشهد جرافيك — فيديو معلوماتي">
+          <img src="assets/work/scene-02.jpg" alt="مشهد جرافيك من فيديو معلوماتي" loading="lazy" decoding="async" width="700" height="1244">
+          <span class="work-tag">مشهد من فيديو</span>
+        </button></li>
+        <li><button class="work-item" type="button" data-full="assets/work/scene-03.jpg" data-caption="مشهد جرافيك — قصة مصوّرة">
+          <img src="assets/work/scene-03.jpg" alt="مشهد جرافيك من قصة مصوّرة" loading="lazy" decoding="async" width="700" height="1244">
+          <span class="work-tag">قصة مصوّرة</span>
+        </button></li>
+        <li><button class="work-item" type="button" data-full="assets/work/scene-04.jpg" data-caption="مشهد جرافيك — ريل ترفيهي">
+          <img src="assets/work/scene-04.jpg" alt="مشهد جرافيك من ريل ترفيهي" loading="lazy" decoding="async" width="700" height="1244">
+          <span class="work-tag">ريل ترفيهي</span>
+        </button></li>
+        <li><button class="work-item" type="button" data-full="assets/work/scene-05.jpg" data-caption="مشهد جرافيك — شرح علمي">
+          <img src="assets/work/scene-05.jpg" alt="مشهد جرافيك من فيديو شرح علمي" loading="lazy" decoding="async" width="700" height="1244">
+          <span class="work-tag">شرح علمي</span>
+        </button></li>
+        <li><button class="work-item" type="button" data-full="assets/work/scene-06.jpg" data-caption="مشهد جرافيك — وصفة">
+          <img src="assets/work/scene-06.jpg" alt="مشهد جرافيك من فيديو وصفة" loading="lazy" decoding="async" width="700" height="1244">
+          <span class="work-tag">وصفة</span>
+        </button></li>
+        <li><button class="work-item" type="button" data-full="assets/work/brand-lightbulb.jpg" data-caption="بروفايل «فكرة» — مفهوم اللمبة">
+          <img src="assets/work/brand-lightbulb.jpg" alt="بروفايل قناة فكرة — مفهوم اللمبة" loading="lazy" decoding="async" width="700" height="700">
+          <span class="work-tag">بروفايل براند</span>
+        </button></li>
+        <li><button class="work-item" type="button" data-full="assets/work/brand-comic.jpg" data-caption="بروفايل «فكرة» — مفهوم الكوميك">
+          <img src="assets/work/brand-comic.jpg" alt="بروفايل قناة فكرة — مفهوم الكوميك" loading="lazy" decoding="async" width="700" height="700">
+          <span class="work-tag">بروفايل براند</span>
+        </button></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="voice" class="section section-alt">
+    <div class="wrap">
+      <h2>عينات صوت</h2>
+      <p class="section-sub">أربع عينات من التعليق الصوتي اللي بيطلع في الفيديوهات. دوس على الزرار تسمع.</p>
+
+      <ul class="voice-grid">
+        <li class="voice-card">
+          <h3>تعليق صوتي لوصفة</h3>
+          <p class="voice-use">وصفة أكل — شرح خطوة بخطوة</p>
+          <audio controls preload="none" src="assets/audio/voice-recipe.mp3"></audio>
+        </li>
+        <li class="voice-card">
+          <h3>راوي قصص</h3>
+          <p class="voice-use">حكاية قصيرة بصوت هادي</p>
+          <audio controls preload="none" src="assets/audio/voice-storyteller.mp3"></audio>
+        </li>
+        <li class="voice-card">
+          <h3>شرح علمي</h3>
+          <p class="voice-use">فيديو «إيه لو» وشرح مبسّط</p>
+          <audio controls preload="none" src="assets/audio/voice-explainer.mp3"></audio>
+        </li>
+        <li class="voice-card">
+          <h3>إعلان وريل ترفيهي</h3>
+          <p class="voice-use">فويس سريع لإعلان قصير أو ريل</p>
+          <audio controls preload="none" src="assets/audio/voice-reels.mp3"></audio>
+        </li>
+      </ul>
+      <p class="voice-note">الصوت من إنتاجنا، وبيتسجّل بنفس النبرة اللي في الفيديو النهائي.</p>
+    </div>
+  </section>
+
   <section id="pricing" class="section">
     <div class="wrap">
       <h2>الباقات</h2>
@@ -670,12 +751,52 @@
   </section>
 </main>
 
+<dialog class="lightbox" id="lightbox" aria-label="صورة أكبر">
+  <button class="lightbox-close" type="button" data-lightbox-close aria-label="اقفل">×</button>
+  <figure>
+    <img id="lightbox-img" src="" alt="">
+    <figcaption id="lightbox-cap"></figcaption>
+  </figure>
+</dialog>
+
 <footer class="foot">
   <div class="wrap foot-inner">
     <p><img class="foot-logo" src="logo-dark.svg" alt="أحمد المصري" width="70" height="24"> · وكالة محتوى وإدارة حسابات · <a href="social-media.html">السوشيال والمحتوى</a> · <a href="services.html">الفيديو</a> · <a href="thumbnails.html">الثمبنيلز</a> · <a href="media-buying.html">الميديا باينج</a> · <a href="support.html">ابعتلي دولار</a></p>
     <p class="muted">© ٢٠٢٦</p>
   </div>
 </footer>
+
+<script>
+/* معرض الأعمال: فتح الصورة بحجم أكبر */
+(function () {
+  'use strict';
+  var box = document.getElementById('lightbox');
+  if (!box || typeof box.showModal !== 'function') return;
+  var img = document.getElementById('lightbox-img');
+  var cap = document.getElementById('lightbox-cap');
+  var lastFocus = null;
+
+  function close() {
+    box.close();
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-full]'), function (btn) {
+    btn.addEventListener('click', function () {
+      lastFocus = btn;
+      img.src = btn.getAttribute('data-full');
+      img.alt = btn.getAttribute('data-caption') || '';
+      cap.textContent = btn.getAttribute('data-caption') || '';
+      box.showModal();
+    });
+  });
+
+  box.addEventListener('click', function (event) {
+    if (event.target === box || event.target.hasAttribute('data-lightbox-close')) close();
+  });
+  box.addEventListener('close', function () { img.src = ''; });
+})();
+</script>
 
 <script>
 /* بحث فوري في كروت الخدمات والباقات + فورم التواصل على واتساب — من غير سيرفر */
