@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 <style>
   .hero-inner { display: grid; grid-template-columns: 1.02fr .98fr; gap: 36px; align-items: center; }
   .hero-figure { margin: 0; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
@@ -43,6 +43,7 @@
     <nav class="nav">
       <a href="#services">الخدمات</a>
       <a href="#gallery">أعمالنا</a>
+      <a href="#clients">عملاؤنا</a>
       <a href="#voice">عينات صوت</a>
       <a href="#pricing">الباقات</a>
       <a href="#team">الفريق</a>
@@ -489,7 +490,45 @@
     </div>
   </section>
 
-    <section id="voice" class="section section-alt">
+          <section id="clients" class="section section-alt">
+    <div class="wrap">
+      <h2>نبذة عن عملائنا</h2>
+      <p class="section-sub">البراندات اللي بننتج وبننشر لها، وكل حساباتها في مكان واحد.</p>
+
+      <ul class="client-grid">
+        <li class="client-card">
+          <div class="client-head"><h3>ريلزاوي</h3></div>
+          <p class="client-line">قناة أفلام وترفيه: ملخصات أفلام ومسلسلات، وحلقات درامية قصيرة من إنتاجنا زي «البواب» و«الورد» و«الكرسي».</p>
+          <p class="client-line">شغل بصوت وتريلرات وصور من الفيلم، وحلقات صامتة بتعتمد على الصورة والحركة.</p>
+
+          <div class="client-links">
+            <a class="client-link" href="https://www.facebook.com/1739244206332676" target="_blank" rel="noopener">فيسبوك</a>
+            <a class="client-link" href="https://www.instagram.com/reelzawy55" target="_blank" rel="noopener">إنستجرام</a>
+          </div>
+        </li>
+        <li class="client-card">
+          <div class="client-head"><h3>مصر اليوم</h3></div>
+          <p class="client-line">أخبار وترند أول بأول: نشرات يومية قصيرة عن الطقس والأحداث والترند في مصر.</p>
+          <p class="client-line">صياغة سريعة على مقاس السوشيال ميديا، مع صوت نشرة ثابت ومشاهد مساندة.</p>
+
+        </li>
+        <li class="client-card">
+          <div class="client-head"><h3>فكرة</h3></div>
+          <p class="client-line">محتوى متنوع: تمارين، أكل وصحة، تاريخ وقصص، وأفلام. كل حلقة فكرة واحدة واضحة.</p>
+          <p class="client-line">فيديو قصير بلغة بسيطة وصورة واحدة قوية، وبصوت شرح ثابت للبراند.</p>
+
+        </li>
+        <li class="client-card" style="--client-accent:#ff7ab8">
+          <div class="client-head"><span class="client-avatar" style="--client-accent:#ff7ab8">ز</span><h3>زعبولة</h3></div>
+          <p class="client-line">براند محتوى أطفال، بطلة الحكايات شخصية كرتونية بنت بشعر وردي.</p>
+          <p class="client-line">حلقات قصيرة بلغة بسيطة وألوان مبهجة، بتوصل للأطفال وأهاليهم.</p>
+
+        </li>
+      </ul>
+    </div>
+  </section>
+
+<section id="voice" class="section section-alt">
     <div class="wrap">
       <h2>عينات صوت</h2>
       <p class="section-sub">عينات من التعليق الصوتي اللي بيطلع في الفيديوهات، مقسّمة بالنوع. دوس على الزرار تسمع.</p>
@@ -1063,6 +1102,6 @@
 })();
 </script>
 
-<script src="calculator.js?v=3" defer></script>
+<script src="calculator.js?v=4" defer></script>
 </body>
 </html>

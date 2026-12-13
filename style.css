@@ -715,3 +715,54 @@ h2 { font-size: clamp(24px, 3.4vw, 34px); margin: 0 0 10px; font-weight: 800; le
   .media-row { grid-template-columns: 1fr; align-items: stretch; }
   .media-name { font-size: 16px; }
 }
+
+/* نبذة عن عملائنا */
+.client-head { display: flex; align-items: center; gap: 10px; margin: 0 0 10px; }
+.client-head h3 { margin: 0; }
+.client-avatar {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 16px;
+  font-weight: 800;
+  color: #0b0c10;
+  background: linear-gradient(135deg, var(--client-accent, #ff7ab8), #fff);
+}
+.client-card[style*="--client-accent"] { border-color: var(--client-accent, var(--line)); }
+.client-card[style*="--client-accent"] h3 { color: var(--client-accent); }
+
+.client-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+.client-card {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, .02);
+  padding: 20px 20px 18px;
+}
+.client-card h3 { margin: 0 0 10px; font-size: 20px; font-weight: 800; }
+.client-line { margin: 0 0 8px; font-size: 14.5px; line-height: 1.85; color: var(--muted); }
+.client-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.client-link {
+  display: inline-block;
+  padding: 7px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--fg, #fff);
+  text-decoration: none;
+  transition: border-color .18s ease, color .18s ease, transform .18s ease;
+}
+.client-link:hover { border-color: rgba(242, 181, 68, .55); color: var(--accent); transform: translateY(-1px); }
+.client-link-soon { color: var(--muted); font-weight: 600; }
+@media (max-width: 980px) { .client-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 680px) { .client-grid { grid-template-columns: 1fr; } }
