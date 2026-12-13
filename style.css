@@ -592,6 +592,23 @@ h2 { font-size: clamp(24px, 3.4vw, 34px); margin: 0 0 10px; font-weight: 800; le
 .lightbox-close:hover { border-color: var(--accent); color: var(--accent); }
 
 /* ---- عينات الصوت ---- */
+.voice-group {
+  margin: 34px 0 14px;
+  font-size: 18px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.voice-group::before {
+  content: "";
+  width: 6px;
+  height: 18px;
+  border-radius: 3px;
+  background: linear-gradient(var(--accent), var(--accent-2));
+}
+.voice-group:first-of-type { margin-top: 8px; }
+.voice-card h4 { margin: 0 0 4px; font-size: 17px; font-weight: 800; }
 .voice-grid {
   list-style: none;
   margin: 0;
@@ -664,4 +681,37 @@ h2 { font-size: clamp(24px, 3.4vw, 34px); margin: 0 0 10px; font-weight: 800; le
   .nav a:not(.btn), .nav .nav-more { display: inline-flex; }
   .nav a { font-size: 13.5px; }
   .nav-more-menu { position: fixed; inset-inline-start: 12px; inset-inline-end: 12px; top: 108px; }
+}
+
+/* حاسبة الميديا باينينج */
+.media-rows { display: grid; gap: 12px; margin: 0 0 20px; }
+.media-row {
+  display: grid;
+  grid-template-columns: 110px 1fr 1fr;
+  gap: 12px;
+  align-items: end;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, .02);
+}
+.media-name { font-weight: 800; font-size: 15px; align-self: center; }
+.media-field { display: grid; gap: 6px; font-size: 12.5px; color: var(--muted); }
+.media-input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, .04);
+  color: var(--fg, #fff);
+  font: inherit;
+  font-size: 15px;
+  direction: ltr;
+  text-align: center;
+}
+.media-input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.calc-media .calc-package { line-height: 1.9; }
+@media (max-width: 760px) {
+  .media-row { grid-template-columns: 1fr; align-items: stretch; }
+  .media-name { font-size: 16px; }
 }

@@ -141,3 +141,95 @@
 
   Array.prototype.forEach.call(document.querySelectorAll('[data-calc]'), init);
 })();
+
+/* حاسبة الميديا باينينج (المشاهدات) — سعر الألف مشاهدة قابل للتعديل من الصفحة */
+(function () {
+  'use strict';
+
+  var WHATSAPP = '201555695569';
+  var AR = ['٠', '١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩'];
+
+  function toArabic(value) {
+    return String(value).replace(/[0-9]/g, function (d) { return AR[+d]; });
+  }
+
+  function fmt(num) {
+    var parts = Math.round(num).toString().split('');
+    var out = '';
+    var count = 0;
+    for (var i = parts.length - 1; i >= 0; i--) {
+      out = parts[i] + out;
+      count++;
+      if (count % 3 === 0 && i > 0) out = '٬' + out;
+    }
+    return toArabic(out);
+  }
+
+  var NAMES = {
+    tiktok: 'تيك توك',
+    youtube: 'يوتيوب',
+    instagram: 'إنستجرام',
+    facebook: 'فيسبوك'
+  };
+
+  function init(root) {
+    var rows = root.querySelectorAll('.media-row');
+    var totalLabel = root.querySelector('[data-media-total]');
+    var detailLabel = root.querySelector('[data-media-detail]');
+    var waLink = root.querySelector('[data-media-wa]');
+    if (!rows.length || !totalLabel) return;
+
+    function read() {
+      var out = [];
+      for (var i = 0; i < rows.length; i++) {
+        var row = rows[i];
+        var nameEl = row.querySelector('.media-name');
+        var viewsEl = row.querySelector('[data-media-views]');
+        var rateEl = row.querySelector('[data-media-rate]');
+        var key = nameEl ? nameEl.textContent.trim() : '';
+        var views = Math.max(0, parseInt(viewsEl && viewsEl.value, 10) || 0);
+        var rate = Math.max(0, parseFloat(rateEl && rateEl.value) || 0);
+        out.push({ name: key, views: views, rate: rate, cost: (views / 1000) * rate });
+      }
+      return out;
+    }
+
+    function update() {
+      var data = read();
+      var total = 0;
+      var lines = [];
+      for (var i = 0; i < data.length; i++) {
+        var d = data[i];
+        total += d.cost;
+        if (d.views > 0) {
+          lines.push(d.name + ': ' + fmt(d.views) + ' مشاهدة × ' + toArabic(d.rate) + ' جنيه للألف = ' + fmt(d.cost) + ' جنيه');
+        }
+      }
+      totalLabel.textContent = fmt(total);
+      if (detailLabel) {
+        if (!lines.length) {
+          detailLabel.textContent = 'اكتب عدد المشاهدات على المنصات اللي محتاجها.';
+        } else {
+          detailLabel.innerHTML = lines.join('<br>');
+        }
+      }
+      if (waLink) {
+        var msg = 'عايز أعرف تكلفة ميديا باينينج (مشاهدات):\n' + (lines.length ? lines.join('\n') : 'لسه مش محدّد الأرقام') +
+                  '\n\nالتكلفة التقديرية من حاسبة الموقع: ' + fmt(total) + ' جنيه.';
+        waLink.href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(msg);
+      }
+    }
+
+    for (var i = 0; i < rows.length; i++) {
+      var inputs = rows[i].querySelectorAll('input');
+      for (var j = 0; j < inputs.length; j++) {
+        inputs[j].addEventListener('input', update);
+        inputs[j].addEventListener('change', update);
+      }
+    }
+    update();
+  }
+
+  var roots = document.querySelectorAll('[data-media-calc]');
+  for (var k = 0; k < roots.length; k++) init(roots[k]);
+})();
