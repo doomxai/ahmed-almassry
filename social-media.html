@@ -159,6 +159,43 @@
       <h2>باقات إدارة الحسابات</h2>
       <p class="section-sub">بالجنيه المصري، شهريًا. تلات باقات، وكل باقة مكتوب فيها بالظبط إنت بتاخد إيه.</p>
 
+      <div class="calc" data-calc>
+        <div class="calc-head">
+          <h3>احسب سعرك التقديري</h3>
+          <p>اختار نوع الخدمة وعدد القطع في الشهر، والسعر بيظهر على طول.</p>
+        </div>
+
+        <div class="calc-grid">
+          <div class="calc-field">
+            <label class="calc-label" for="calc-type">نوع الخدمة</label>
+            <select class="calc-select" id="calc-type" data-calc-type>
+              <option value="social">إدارة سوشيال ميديا</option>
+              <option value="posts">كتابة بوستات وكابشنات</option>
+              <option value="scripts">كتابة سكريبتات فيديو</option>
+              <option value="articles">كتابة مقالات</option>
+            </select>
+          </div>
+
+          <div class="calc-field">
+            <label class="calc-label" for="calc-qty"><span data-calc-unit>عدد البوستات في الشهر</span>: <b data-calc-qty>١٢</b></label>
+            <input class="calc-range" id="calc-qty" type="range" min="4" max="40" step="1" value="12" data-calc-range>
+            <div class="calc-scale"><span data-calc-min>٤</span><span data-calc-max>٤٠</span></div>
+          </div>
+        </div>
+
+        <div class="calc-out">
+          <div>
+            <p class="calc-out-label">السعر التقديري</p>
+            <p class="calc-price"><b data-calc-price aria-live="polite">٧٥٠٠</b> <span>جنيه / شهر</span></p>
+            <p class="calc-package" data-calc-package>ده سعر باقة بداية (١٢ بوست) بالظبط.</p>
+          </div>
+          <a class="btn btn-big calc-btn" data-calc-wa href="https://wa.me/201555695569" target="_blank" rel="noopener">ابعت على واتساب</a>
+        </div>
+
+        <p class="calc-note">الأرقام تقديرية ومبنية على باقات الموقع، والسعر النهائي بيتحدد بعد ما نعرف المحتوى وعدد المنصات. الإعلانات المدفوعة مش داخلة في الحساب.</p>
+      </div>
+
+
       <div class="price-grid">
         <article class="price-card">
           <h3>باقة بداية</h3>
@@ -496,5 +533,6 @@
   </div>
 </footer>
 
+<script src="calculator.js" defer></script>
 </body>
 </html>
