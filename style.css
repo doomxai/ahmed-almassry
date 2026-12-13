@@ -731,6 +731,7 @@ h2 { font-size: clamp(24px, 3.4vw, 34px); margin: 0 0 10px; font-weight: 800; le
   color: #0b0c10;
   background: linear-gradient(135deg, var(--client-accent, #ff7ab8), #fff);
 }
+.client-avatar-img { border-radius: 12px; object-fit: cover; background: #23261c; }
 .client-card[style*="--client-accent"] { border-color: var(--client-accent, var(--line)); }
 .client-card[style*="--client-accent"] h3 { color: var(--client-accent); }
 
