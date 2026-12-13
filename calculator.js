@@ -16,6 +16,7 @@
   var TYPES = {
     social: {
       unit: 'عدد البوستات في الشهر',
+      word: 'بوست',
       min: 4, max: 40, start: 12,
       price: function (n) {
         if (n <= 12) return 7500;
@@ -36,6 +37,7 @@
     },
     posts: {
       unit: 'عدد البوستات في الشهر',
+      word: 'بوست',
       min: 4, max: 30, start: 12,
       price: function (n) {
         return n <= 12 ? 3000 : 3000 + (n - 12) * 250;
@@ -51,6 +53,7 @@
     },
     scripts: {
       unit: 'عدد السكريبتات في الشهر',
+      word: 'سكريبت',
       min: 2, max: 16, start: 8,
       price: function (n) {
         return n <= 8 ? 3500 : 3500 + (n - 8) * 437.5;
@@ -66,6 +69,7 @@
     },
     articles: {
       unit: 'عدد المقالات في الشهر',
+      word: 'مقال',
       min: 1, max: 12, start: 4,
       price: function (n) {
         return n <= 4 ? 4500 : 4500 + (n - 4) * 1125;
@@ -112,21 +116,26 @@
       }
     }
 
-    function applyType() {
+    function syncType() {
       var cfg = current();
       range.min = String(cfg.min);
       range.max = String(cfg.max);
       range.step = '1';
-      range.value = String(cfg.start);
       if (unitLabel) unitLabel.textContent = cfg.unit;
-      if (minLabel) minLabel.textContent = toArabic(cfg.min);
-      if (maxLabel) maxLabel.textContent = toArabic(cfg.max);
+      if (minLabel) minLabel.textContent = toArabic(cfg.min) + ' ' + cfg.word;
+      if (maxLabel) maxLabel.textContent = toArabic(cfg.max) + ' ' + cfg.word;
+    }
+
+    function applyType() {
+      syncType();
+      range.value = String(current().start);
       update();
     }
 
     typeSelect.addEventListener('change', applyType);
     range.addEventListener('input', update);
     range.addEventListener('change', update);
+    syncType();
     update();
   }
 
