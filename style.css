@@ -742,7 +742,7 @@ h2 { font-size: clamp(24px, 3.4vw, 34px); margin: 0 0 10px; font-weight: 800; le
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(288px, 1fr));
   gap: 18px;
 }
 .client-card {
@@ -767,5 +767,4 @@ h2 { font-size: clamp(24px, 3.4vw, 34px); margin: 0 0 10px; font-weight: 800; le
 }
 .client-link:hover { border-color: rgba(242, 181, 68, .55); color: var(--accent); transform: translateY(-1px); }
 .client-link-soon { color: var(--muted); font-weight: 600; }
-@media (max-width: 980px) { .client-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 680px) { .client-grid { grid-template-columns: 1fr; } }
