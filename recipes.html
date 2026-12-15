@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أحمد المصري ويب سايت | وصفات الفيديوهات</title>
+<meta name="description" content="كل وصفة نزّلناها على برانداتنا، بمقاديرها المكتوبة بالحرف زي ما هي في الفيديو، مع لينك الفيديو الأصلي.">
+<meta property="og:title" content="أحمد المصري ويب سايت | وصفات الفيديوهات">
+<meta property="og:site_name" content="أحمد المصري ويب سايت">
+<meta property="og:description" content="وصفات من فيديوهاتنا: المقادير بالحرف، ولينك الفيديو الأصلي على المنصة.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="logo-icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .recipes { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .recipe {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .recipe-cover { position: relative; background: #0e1016; border-bottom: 1px solid var(--line); }
+  .recipe-cover img { display: block; width: 100%; height: auto; }
+  .recipe-cover-plain {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    min-height: 168px;
+    padding: 26px 24px;
+    background:
+      radial-gradient(120% 140% at 85% 0%, rgba(242, 181, 68, 0.22) 0%, rgba(242, 181, 68, 0) 60%),
+      radial-gradient(120% 140% at 0% 100%, rgba(70, 211, 154, 0.14) 0%, rgba(70, 211, 154, 0) 55%),
+      #12141b;
+  }
+  .recipe-cover-label {
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--accent);
+  }
+  .recipe-cover-title { font-size: 27px; font-weight: 800; line-height: 1.35; }
+  .recipe-body { padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 10px; }
+  .recipe-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .recipe-head h3 { margin: 0; font-size: 21px; font-weight: 800; }
+  .recipe-tag {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--accent);
+    background: rgba(242, 181, 68, 0.08);
+    border: 1px solid rgba(242, 181, 68, 0.25);
+    border-radius: 999px;
+    padding: 3px 12px;
+    white-space: nowrap;
+  }
+  .recipe-note { margin: 0; color: var(--muted); font-size: 14.5px; }
+  .recipe-sub {
+    margin: 8px 0 0;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--accent-2);
+    letter-spacing: 0.4px;
+  }
+  .recipe-ingredients, .recipe-steps { margin: 0; padding-inline-start: 22px; color: var(--text); font-size: 15.5px; line-height: 1.95; }
+  .recipe-ingredients li::marker { color: var(--accent); }
+  .recipe-steps li::marker { color: var(--accent-2); font-weight: 700; }
+  .recipe-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+  .recipe-links a {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 7px 16px;
+  }
+  .recipe-links a:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+  .recipes-note { color: var(--muted); font-size: 14.5px; margin: 26px 0 0; }
+  @media (max-width: 760px) {
+    .recipes { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-inner">
+    <div class="logo"><img src="logo-dark.svg" alt="أحمد المصري ويب سايت" width="133" height="46"></div>
+    <nav class="nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="social-media.html">السوشيال والمحتوى</a>
+      <a href="media-buying.html">الميديا باينج</a>
+      <a href="production.html">إنتاج</a>
+      <a href="recipes.html">الوصفات</a>
+      <a class="btn btn-small" href="https://wa.me/201555695569" target="_blank" rel="noopener">كلمنا</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">وصفات من فيديوهاتنا</p>
+      <h1>كل وصفة نزّلناها،<br>بمقاديرها بالحرف.</h1>
+      <p class="lead">
+        الوصفات اللي بنعملها في الفيديوهات، مكتوبة هنا بالمقادير زي ما هي بالظبط في الفيديو،
+        ومعاها لينك الفيديو الأصلي على المنصة.
+      </p>
+      <ul class="chips">
+        <li>المقادير بالحرف</li>
+        <li>لينك الفيديو الأصلي</li>
+        <li id="recipes-count">وصفة واحدة لحد دلوقتي</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="recipes" class="section">
+    <div class="wrap">
+      <h2>الوصفات</h2>
+      <p class="section-sub">كل وصفة كارت لوحده. بنضيف وصفة جديدة كل ما فيديو جديد ينزل.</p>
+      <div class="recipes" id="recipes-list"></div>
+      <noscript>
+        <p class="recipes-note">الوصفات بتظهر بالجافاسكريبت. لو مش ظاهرة عندك، فعّل الجافاسكريبت في المتصفح.</p>
+      </noscript>
+      <p class="recipes-note">المقادير مكتوبة زي ما هي في الفيديو من غير تعديل. لو حسّيت إن مقادير معينة ناقصة، ده اللي في الفيديو نفسه.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <p><img class="foot-logo" src="logo-dark.svg" alt="أحمد المصري ويب سايت" width="70" height="24"> · أحمد المصري ويب سايت · <a href="index.html">الرئيسية</a> · <a href="social-media.html">السوشيال والمحتوى</a> · <a href="services.html">الفيديو</a></p>
+    <p class="muted">© ٢٠٢٦</p>
+  </div>
+</footer>
+
+<script src="recipes.js"></script>
+</body>
+</html>
