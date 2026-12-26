@@ -9,12 +9,19 @@
   var base = "https://almassry65-max.github.io/ahmed-almassry";
   var path = location.pathname.replace(/^\/ahmed-almassry/, "");
   if (!path) path = "/";
-  location.replace(base + path + location.search + location.hash);
+  window.__newTarget = base + path + location.search + location.hash;
+  try { location.replace(window.__newTarget); } catch (e) {}
 })();
 </script>
 </head>
 <body style="font-family:system-ui,sans-serif;text-align:center;padding:40px;direction:rtl">
-<p>الصفحة دي بقت على لينك جديد:</p>
-<p><a href="https://almassry65-max.github.io/ahmed-almassry/">https://almassry65-max.github.io/ahmed-almassry/</a></p>
+<p>الصفحة دي بقت على لينك جديد. لو مفتحتش لوحدها، اضغط اللينك:</p>
+<p><a id="newlink" href="https://almassry65-max.github.io/ahmed-almassry/">https://almassry65-max.github.io/ahmed-almassry/</a></p>
+<script>
+(function(){
+  var a = document.getElementById("newlink");
+  if (a && window.__newTarget) { a.href = window.__newTarget; a.textContent = window.__newTarget; }
+})();
+</script>
 </body>
 </html>
